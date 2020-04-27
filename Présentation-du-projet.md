@@ -45,7 +45,7 @@ Si votre fichier à une extension en ".py" (donc un fichier python), vous pourre
 
 ![Compilation et erreurs](https://raw.githubusercontent.com/mauricelambert/SecurityEditor/master/Capture/Compilation.JPG)
 
-Vous pourrez aussi créé des script en 1 ligne, cette fonctionnalité permet de lancer un script complet en une ligne de commande (par exemple lorsque vous n'avez pas les droits de créer un fichier sur un server linux vous pourrez lancer la ligne de commande suivante : **python3 -c """&lt;la ligne créée par l'application&gt;"""**). Vous trouverez cette ligne dans _/dossier/de/votre/projet/"&lt;nom de votre projet&gt;"___oneline.py_.
+Vous pourrez aussi créé des script en 1 ligne, cette fonctionnalité permet de lancer un script complet en une ligne de commande (par exemple lorsque vous n'avez pas les droits de créer un fichier sur un server linux vous pourrez lancer la ligne de commande suivante : **python3 -c """&lt;la ligne créée par l'application&gt;"""**). Vous trouverez cette ligne dans _/dossier/de/votre/projet/"&lt;nom de votre projet&gt;"_oneline.py.
 
 ### Execute
 
