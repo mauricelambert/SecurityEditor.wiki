@@ -32,5 +32,19 @@ Si vous souhaitez crypter votre fichier il est fortement recommandé d'utiliser 
 
 ### Checksums
 
+Pour voir les checksums (empreintes de votre fichier) cliqué sur le menu "Checksums->Voir les checksums", ils s'afficheront dans la console. Vous remarquerez que vous pouvez sélectionner une zone puis cliquer sur ce même menu pour avoir les checksums de cette zone seulement (cf image ci-dessous). La partie "SELECT" correspond au checksums de la partie du fichier sélectionnée (si vous avez sélectionné une partie du fichier seulement) et la partie "FILE" qui correspond au checksums du fichier en entier (toujours présente).
+Si vous souhaiter partager votre fichier vous pouvez générer le un fichier d'empreinte ce fichier sera créé dans le dossier /dossier/de/votre/projet/<nom de votre projet>.<extension>.hash.
+
 ![Checksums](https://raw.githubusercontent.com/mauricelambert/SecurityEditor/master/Capture/checksums.JPG)
 
+### Script python
+
+Si votre fichier à une extension en ".py" (donc un fichier python), vous pourrez compiler votre code afin de permettre une exécution plus rapide de votre script. Une fois compilé l’interpréteur ne re-compile pas votre projet et ne vérifie pas les erreurs de syntaxe (donc le script se lance plus rapidement), par contre votre script ne sera lisible facilement donc il sera plus compliqué de le modifier. Pour cette opération cliquez dans le menu : "Script Python->Compilation du fichier", si votre erreur comporte des erreurs de syntaxe vous les verrez apparaître dans la console.
+
+![Compilation et erreurs](https://raw.githubusercontent.com/mauricelambert/SecurityEditor/master/Capture/Compilation.JPG)
+
+Vous pourrez aussi créé des script en 1 ligne, cette fonctionnalité permet de lancer un script complet en une ligne de commande (par exemple lorsque vous n'avez pas les droits de créer un fichier sur un server linux vous pourrez lancer la ligne de commande suivante : python3 -c """<la ligne créée par l'application>"""). Vous trouverez cette ligne dans /dossier/de/votre/projet/<nom de votre projet>_oneline.py.
+
+### Execute
+
+Vous pourrez exécuter vos script en appuyant sur F5 ou sur le menu "Execute". Il est important de bien configurer votre SecurityEditor pour utiliser cette fonctionnalité (cf page de configuration). Il est important de noter que votre sortie standard, entrée standard et sortie d'erreur ne peuvent pas être modifié (donc votre programme interagira avec vous depuis la console habituelle et non la console de SecurityEditor !).
