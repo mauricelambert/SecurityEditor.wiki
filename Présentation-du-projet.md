@@ -30,22 +30,22 @@ Utilisez le menu "Compression" pour :
 
 ### Cryptage
 
-Si vous souhaitez crypter votre fichier il est fortement recommandé d'utiliser le menu : "Cryptage->Cryptage : fort" qui nécessite une clés de cryptage. Le cryptage faible et réservé aux documents non critique que vous voudriez protéger rapidement mais faiblement (en effet sans SecurityEditor il est possible de décrypter les fichiers en quelques heures). Je rappel que plus votre mot de passe sera fort plus le cryptage tiendra contre une attaque dite de "bruteforce".
+Si vous souhaitez crypter votre fichier il est fortement recommandé d'utiliser le menu : "Cryptage->Cryptage : fort" qui nécessite une clé de cryptage. Le cryptage faible est réservé aux documents non critiques que vous voudriez protéger rapidement mais faiblement (en effet sans SecurityEditor il est possible de décrypter les fichiers en quelques heures). Je rappelle que plus votre mot de passe sera fort plus le cryptage tiendra contre une attaque dite de "bruteforce".
 
 ### Checksums
 
-Pour voir les checksums (empreintes de votre fichier) cliqué sur le menu "Checksums->Voir les checksums", ils s'afficheront dans la console. Vous remarquerez que vous pouvez sélectionner une zone puis cliquer sur ce même menu pour avoir les checksums de cette zone seulement (cf image ci-dessous). La partie "SELECT" correspond au checksums de la partie du fichier sélectionnée (si vous avez sélectionné une partie du fichier seulement) et la partie "FILE" qui correspond au checksums du fichier en entier (toujours présente).
-Si vous souhaiter partager votre fichier vous pouvez générer le un fichier d'empreinte ce fichier sera créé dans le dossier _/dossier/de/votre/projet/"&lt;nom de votre projet&gt;"."&lt;extension&gt;".hash_.
+Pour voir les checksums (empreintes de votre fichier) cliquez sur le menu "Checksums->Voir les checksums", ils s'afficheront dans la console. Vous remarquerez que vous pouvez sélectionner une zone puis cliquer sur ce même menu pour avoir les checksums de cette zone seulement (cf image ci-dessous). La partie "SELECT" correspond aux checksums de la partie du fichier sélectionnée (si vous avez sélectionné une partie du fichier seulement) et la partie "FILE" qui correspond aux checksums du fichier en entier (toujours présente).
+Si vous souhaitez partager votre fichier vous pouvez générer le fichier d'empreinte, ce fichier sera créé dans le dossier _/dossier/de/votre/projet/"&lt;nom de votre projet&gt;"."&lt;extension&gt;".hash_.
 
 ![Checksums](https://raw.githubusercontent.com/mauricelambert/SecurityEditor/master/Capture/checksums.JPG)
 
 ### Script python
 
-Si votre fichier à une extension en ".py" (donc un fichier python), vous pourrez compiler votre code afin de permettre une exécution plus rapide de votre script. Une fois compilé l’interpréteur ne re-compile pas votre projet et ne vérifie pas les erreurs de syntaxe (donc le script se lance plus rapidement), par contre votre script ne sera lisible facilement donc il sera plus compliqué de le modifier. Pour cette opération cliquez dans le menu : "Script Python->Compilation du fichier", si votre erreur comporte des erreurs de syntaxe vous les verrez apparaître dans la console.
+Si votre fichier a une extension en ".py" (donc un fichier python), vous pourrez compiler votre code afin de permettre une exécution plus rapide de votre script. Une fois compilé l’interpréteur ne re-compile pas votre projet et ne vérifie pas les erreurs de syntaxe (donc le script se lance plus rapidement), par contre votre script ne sera pas lisible facilement donc il sera plus compliqué de le modifier. Pour cette opération cliquez dans le menu : "Script Python->Compilation du fichier", si votre erreur comporte des erreurs de syntaxe vous les verrez apparaître dans la console.
 
 ![Compilation et erreurs](https://raw.githubusercontent.com/mauricelambert/SecurityEditor/master/Capture/Compilation.JPG)
 
-Vous pourrez aussi créé des script en 1 ligne, cette fonctionnalité permet de lancer un script complet en une ligne de commande (par exemple lorsque vous n'avez pas les droits de créer un fichier sur un server linux vous pourrez lancer la ligne de commande suivante : **python3 -c """&lt;la ligne créée par l'application&gt;"""**). Vous trouverez cette ligne dans */dossier/de/votre/projet/"&lt;nom de votre projet&gt;"*_*oneline.py*.
+Vous pourrez aussi créer des scripts en 1 ligne, cette fonctionnalité permet de lancer un script complet en une ligne de commande (par exemple lorsque vous n'avez pas les droits de créer un fichier sur un serveur linux vous pourrez lancer la ligne de commande suivante : **python3 -c """&lt;la ligne créée par l'application&gt;"""**). Vous trouverez cette ligne dans */dossier/de/votre/projet/"&lt;nom de votre projet&gt;"*_*oneline.py*.
 
 ### Execute
 
