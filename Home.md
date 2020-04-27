@@ -1,7 +1,6 @@
 # SecurityEditor
 
-1. Présentation du projet
-2. Comment utiliser SecurityEditor
-3. Configurer SecurityEditor
+1. [Utiliser SecurityEditor](https://github.com/mauricelambert/SecurityEditor/wiki/Pr%C3%A9sentation-du-projet)
+2. [Configurer SecurityEditor](https://github.com/mauricelambert/SecurityEditor/wiki/Configuration)
 
 ![ScreenCapture de SecurityEditor](https://raw.githubusercontent.com/mauricelambert/SecurityEditor/master/Capture/SecurityEditor.JPG)
